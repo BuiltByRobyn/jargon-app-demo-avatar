@@ -130,46 +130,48 @@ export function AvatarCustomizer({ context = 'profile', onSave: onSaveCallback }
   };
 
   const handleSave = async () => {
-    setIsSaving(true);
+  setIsSaving(true);
 
-    const canvasElement = document.querySelector('.avatar-customization__preview') as HTMLElement;
-    if (canvasElement) {
-      const originalPadding = canvasElement.style.padding;
-      const originalWidth = canvasElement.style.width;
-      const originalHeight = canvasElement.style.height;
+  const canvasElement = document.querySelector('.avatar-customization__preview') as HTMLElement;
+  if (canvasElement) {
+    try {
+      // Get the current dimensions
+      const rect = canvasElement.getBoundingClientRect();
+      
+      // Multiply by a scale factor for higher resolution (2x, 3x, or 4x)
+      const scale = 3; // Adjust this value for quality vs file size
+      
+      const dataUrl = await domtoimage.toJpeg(canvasElement, {
+        quality: 1,
+        bgcolor: '#E7E6DF',
+        width: rect.width * scale,
+        height: rect.height * scale,
+        style: {
+          transform: `scale(${scale})`,
+          transformOrigin: 'top left',
+          width: `${rect.width}px`,
+          height: `${rect.height}px`,
+        }
+      });
 
-      // canvasElement.style.padding = '50px';
-      // canvasElement.style.width = '310px';
-      // canvasElement.style.height = '350px';
-
-      try {
-        const dataUrl = await domtoimage.toJpeg(canvasElement, {
-          quality: 0.95,
-          bgcolor: '#E7E6DF',
-        });
-
-        const link = document.createElement('a');
-        link.download = `${userName.replace(/\s+/g, '-')}-rocky.jpg`;
-        link.href = dataUrl;
-        link.click();
-      } catch (error) {
-        console.error('Download failed:', error);
-      } finally {
-        canvasElement.style.padding = originalPadding;
-        canvasElement.style.width = originalWidth;
-        canvasElement.style.height = originalHeight;
-      }
+      const link = document.createElement('a');
+      link.download = `${userName.replace(/\s+/g, '-')}-rocky.jpg`;
+      link.href = dataUrl;
+      link.click();
+    } catch (error) {
+      console.error('Download failed:', error);
     }
+  }
 
-    setTimeout(() => {
-      setIsSaving(false);
-      setSaveSuccess(true);
-      setTimeout(() => setSaveSuccess(false), 3000);
-      if (onSaveCallback) {
-        onSaveCallback(config);
-      }
-    }, 500);
-  };
+  setTimeout(() => {
+    setIsSaving(false);
+    setSaveSuccess(true);
+    setTimeout(() => setSaveSuccess(false), 3000);
+    if (onSaveCallback) {
+      onSaveCallback(config);
+    }
+  }, 500);
+};
 
   const handleReset = () => {
     setConfig(prev => ({
