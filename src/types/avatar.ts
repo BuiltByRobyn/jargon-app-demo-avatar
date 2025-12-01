@@ -54,7 +54,6 @@ export interface AvatarProps {
 
 
 export interface AvatarCustomizerProps {
-  context?: 'onboarding' | 'profile';
   onSave?: (config: AvatarConfig) => void;
   onBack?: () => void;
 }

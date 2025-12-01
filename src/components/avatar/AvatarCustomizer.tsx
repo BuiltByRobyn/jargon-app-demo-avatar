@@ -66,7 +66,7 @@ const tabs: Tab[] = [
   { id: 'accessories', label: 'Accessories' },
 ];
 
-export function AvatarCustomizer({ context = 'profile', onSave: onSaveCallback }: AvatarCustomizerProps = {}) {
+export function AvatarCustomizer({ onSave: onSaveCallback }: AvatarCustomizerProps = {}) {
   const [isLoading] = useState(false);
   const [isSaving, setIsSaving] = useState(false);
   const [userName, setUserName] = useState('Rocky');
