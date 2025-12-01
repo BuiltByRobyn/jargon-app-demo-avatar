@@ -132,15 +132,15 @@ export function AvatarCustomizer({ context = 'profile', onSave: onSaveCallback }
   const handleSave = async () => {
     setIsSaving(true);
 
-    const canvasElement = document.querySelector('.avatar-customization__canvas') as HTMLElement;
+    const canvasElement = document.querySelector('.avatar-customization__preview') as HTMLElement;
     if (canvasElement) {
       const originalPadding = canvasElement.style.padding;
       const originalWidth = canvasElement.style.width;
       const originalHeight = canvasElement.style.height;
 
-      canvasElement.style.padding = '50px';
-      canvasElement.style.width = '310px';
-      canvasElement.style.height = '350px';
+      // canvasElement.style.padding = '50px';
+      // canvasElement.style.width = '310px';
+      // canvasElement.style.height = '350px';
 
       try {
         const dataUrl = await domtoimage.toJpeg(canvasElement, {

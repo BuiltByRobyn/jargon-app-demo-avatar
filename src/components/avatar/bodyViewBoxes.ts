@@ -1,5 +1,4 @@
 
-// View box sizes for different heights of avatar bodies
 
 export const BODY_VIEWBOXES: Record<string, string> = {
   'body-1': '0 0 271.07 212.6',
