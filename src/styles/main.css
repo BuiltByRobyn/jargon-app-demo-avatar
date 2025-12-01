@@ -2627,57 +2627,88 @@
 
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--shoes[data-shoes=shoe-01] {
   bottom: 3%;
-  left: -3%;
+  left: -5%;
   width: 52%;
   min-height: 16%;
   max-height: 20%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--shoes[data-shoes=shoe-02] {
   bottom: 3%;
-  left: -3%;
+  left: -5%;
   width: 52%;
   min-height: 16%;
   max-height: 20%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--shoes[data-shoes=shoe-03] {
   bottom: 2%;
-  left: -3%;
+  left: -5%;
   width: 52%;
   min-height: 16%;
   max-height: 20%;
 }
+.avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--shoes[data-shoes=shoe-01] {
+  left: -2%;
+  width: 58%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--shoes[data-shoes=shoe-02] {
+  left: -2%;
+  width: 58%;
+}
 .avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--shoes[data-shoes=shoe-03] {
   left: -2%;
-  width: 54%;
+  width: 58%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--shoes[data-shoes=shoe-01] {
-  left: 5%;
-}
-.avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--shoes[data-shoes=shoe-03] {
-  left: 5%;
+  left: 1%;
+  width: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--shoes[data-shoes=shoe-02] {
-  left: 5%;
+  left: 1%;
+  width: 60%;
 }
-.avatar-customization__canvas[data-shape=shape-04-h3], .avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--shoes[data-shoes=shoe-01] {
-  left: -2.1%;
-  width: 47%;
+.avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--shoes[data-shoes=shoe-03] {
+  left: 2%;
+  width: 60%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--shoes[data-shoes=shoe-01] {
+  left: -3.5%;
+  width: 60%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--shoes[data-shoes=shoe-02] {
+  left: -3.5%;
+  width: 60%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--shoes[data-shoes=shoe-03] {
+  left: -3.5%;
+  width: 60%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--shoes[data-shoes=shoe-01] {
+  left: -1%;
+  width: 50%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--shoes[data-shoes=shoe-02] {
+  left: -1%;
+  width: 50%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--shoes[data-shoes=shoe-03] {
+  left: -1%;
+  width: 50%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--hair[data-hair=hair-01] {
-  top: 25%;
-  left: 58%;
+  top: 18%;
+  left: 56%;
   min-height: 50%;
   max-height: 80%;
   width: 110%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--hair[data-hair=hair-02] {
-  top: 9%;
-  left: 55%;
+  top: 5%;
+  left: 50%;
   min-height: 40%;
   max-height: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--hair[data-hair=hair-03] {
-  top: 9%;
+  top: 1%;
   left: 55%;
   width: 50%;
 }
@@ -2687,12 +2718,12 @@
   width: 95%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--hair[data-hair=hair-05] {
-  top: 8%;
+  top: 5%;
   left: 50%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--hair[data-hair=hair-06] {
-  top: 5%;
+  top: 1%;
   left: 51%;
   transform: translateX(-50%);
   min-height: 40%;
@@ -2704,72 +2735,124 @@
   width: 95%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--hair[data-hair=hair-01] {
-  top: 20%;
-  left: 57%;
-  width: 110%;
+  top: 3%;
+  left: 60%;
+  width: 120%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--hair[data-hair=hair-02] {
-  top: 1%;
+  top: -10%;
+  width: 70%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--hair[data-hair=hair-03] {
-  top: 0%;
+  top: -15%;
+  width: 70%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--hair[data-hair=hair-04] {
+  top: -10%;
+  width: 120%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--hair[data-hair=hair-05] {
-  top: 0%;
+  top: -10%;
+  width: 80%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--hair[data-hair=hair-06] {
-  top: -2%;
+  top: -15%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--hair[data-hair=hair-07] {
-  top: -2%;
-  left: 40%;
+  top: -12%;
+  left: 45%;
   width: 95%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--hair[data-hair=hair-01] {
-  left: 60%;
+  top: 5%;
+  left: 63%;
+  width: 120%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--hair[data-hair=hair-02] {
-  top: 1%;
+  top: -5%;
+  left: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--hair[data-hair=hair-03] {
-  top: 0%;
+  top: -13%;
+  left: 57%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--hair[data-hair=hair-04] {
+  top: -5%;
+  left: 57%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--hair[data-hair=hair-05] {
-  top: 0%;
+  top: -8%;
   left: 52%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--hair[data-hair=hair-06] {
-  top: -2%;
+  top: -10%;
+  left: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--hair[data-hair=hair-07] {
-  top: -2%;
+  top: -10%;
   left: 40%;
-  width: 95%;
+  width: 110%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--hair[data-hair=hair-01] {
-  left: 53%;
-  top: 27%;
+  left: 60%;
+  top: 9%;
+  width: 120%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--hair[data-hair=hair-02] {
-  top: 8%;
+  top: -5%;
+  left: 52%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--hair[data-hair=hair-03] {
+  top: -10%;
   left: 52%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--hair[data-hair=hair-04] {
-  top: 13%;
+  top: 1%;
   left: 52%;
   width: 95%;
 }
+.avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--hair[data-hair=hair-05] {
+  top: -5%;
+  left: 52%;
+  width: 60%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--hair[data-hair=hair-06] {
+  top: -10%;
+  left: 52%;
+  width: 50%;
+}
 .avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--hair[data-hair=hair-07] {
-  top: 6%;
+  top: -5%;
   left: 38%;
   width: 95%;
 }
+.avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--hair[data-hair=hair-01] {
+  top: 15%;
+  width: 115%;
+  left: 59%;
+}
 .avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--hair[data-hair=hair-02] {
+  top: 3%;
+  left: 55%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--hair[data-hair=hair-03] {
+  top: -3%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--hair[data-hair=hair-04] {
   top: 6%;
 }
+.avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--hair[data-hair=hair-05] {
+  top: -2%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--hair[data-hair=hair-06] {
+  top: -3%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--hair[data-hair=hair-07] {
+  top: 2%;
+}
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--headwear[data-headwear=cap] {
-  top: 18%;
-  left: 51%;
+  top: 10%;
+  left: 55%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-04][data-hair=hair-01] .avatar-layer--headwear[data-headwear=cap] {
@@ -2787,26 +2870,34 @@
   left: 51%;
   width: 60%;
 }
+.avatar-customization__canvas[data-shape=shape-04-h1][data-hair=hair-01] .avatar-layer--headwear[data-headwear=cap] {
+  top: -2%;
+  left: 60%;
+}
 .avatar-customization__canvas[data-shape=shape-04-h1][data-hair=hair-07] .avatar-layer--headwear[data-headwear=cap] {
-  top: 8%;
-  left: 54%;
+  top: 1%;
+  left: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--headwear[data-headwear=cap] {
-  top: 12%;
+  top: 1%;
   left: 53%;
   width: 60%;
 }
-.avatar-customization__canvas[data-shape=shape-04-h2][data-hair=hair-07] .avatar-layer--headwear[data-headwear=cap] {
-  top: 8%;
+.avatar-customization__canvas[data-shape=shape-04-h2][data-hair=hair-01] .avatar-layer--headwear[data-headwear=cap] {
+  top: 1%;
   left: 54%;
 }
+.avatar-customization__canvas[data-shape=shape-04-h2][data-hair=hair-07] .avatar-layer--headwear[data-headwear=cap] {
+  top: 1%;
+  left: 61%;
+}
 .avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--headwear[data-headwear=cap] {
-  top: 21%;
+  top: 5%;
   left: 51%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--headwear[data-headwear=hard-hat] {
-  top: 10%;
+  top: 5%;
   left: 51%;
   width: 60%;
 }
@@ -2821,23 +2912,36 @@
   width: 80%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--headwear[data-headwear=hard-hat] {
-  top: 2%;
+  top: -10%;
   left: 51%;
   width: 60%;
 }
+.avatar-customization__canvas[data-shape=shape-04-h1][data-hair=hair-01] .avatar-layer--headwear[data-headwear=hard-hat] {
+  top: -10%;
+  left: 60%;
+  width: 60%;
+}
 .avatar-customization__canvas[data-shape=shape-04-h1][data-hair=hair-07] .avatar-layer--headwear[data-headwear=hard-hat] {
-  top: -5%;
+  top: -9%;
+  left: 65%;
+  width: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--headwear[data-headwear=hard-hat] {
-  top: 5%;
+  top: -8%;
   left: 52%;
   width: 60%;
 }
+.avatar-customization__canvas[data-shape=shape-04-h2][data-hair=hair-01] .avatar-layer--headwear[data-headwear=hard-hat] {
+  top: -10%;
+  left: 60%;
+  width: 60%;
+}
 .avatar-customization__canvas[data-shape=shape-04-h2][data-hair=hair-07] .avatar-layer--headwear[data-headwear=hard-hat] {
-  top: -5%;
+  top: -8%;
+  left: 65%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--headwear[data-headwear=hard-hat] {
-  top: 13%;
+  top: -5%;
   left: 50%;
   width: 60%;
 }
@@ -2847,11 +2951,11 @@
   width: 80%;
 }
 .avatar-customization__canvas[data-shape=shape-04][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 5%;
+  top: 8%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-04][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 5%;
+  top: 15%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--headwear[data-headwear=round-hat] {
@@ -2860,34 +2964,34 @@
   width: 90%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 0%;
-  left: 57%;
+  top: -2%;
+  left: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat] {
   top: 2%;
   left: 57%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 6%;
-  left: 54%;
+  top: 3%;
+  left: 55%;
   width: 90%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 6%;
+  top: 0%;
   left: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 4%;
-  left: 57%;
+  top: 6%;
+  left: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 14%;
+  top: 1%;
   left: 52%;
   width: 90%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 8%;
-  left: 55%;
+  top: 3%;
+  left: 57%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat] {
   top: 8%;
@@ -2898,12 +3002,12 @@
   left: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h4][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 6%;
+  top: 12%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--headwear[data-headwear=round-hat-2] {
   top: 10%;
-  left: 52%;
+  left: 55%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-04][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat-2] {
@@ -2931,15 +3035,16 @@
   width: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat-2] {
-  top: 6%;
+  top: 1%;
   left: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat-2] {
-  top: 4%;
-  left: 57%;
+  top: 7%;
+  left: 60%;
+  width: 80%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--headwear[data-headwear=round-hat-2] {
-  top: 15%;
+  top: 1%;
   left: 52%;
   width: 60%;
 }
@@ -2948,60 +3053,62 @@
   left: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat-2] {
-  top: 8%;
+  top: 6%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 20%;
+  top: 10%;
   left: 52%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-04][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 15%;
+  top: 10%;
   left: 54%;
 }
 .avatar-customization__canvas[data-shape=shape-04][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 12%;
+  top: 15%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 10%;
+  top: 0%;
   left: 53%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 9%;
+  top: 1%;
   left: 56%;
+  width: 70%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 5%;
-  left: 57%;
+  top: 1%;
+  left: 60%;
+  width: 70%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  left: 54%;
-  top: 15%;
+  left: 55%;
+  top: 1%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 10%;
+  top: 1%;
   left: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat-3] {
   top: 4%;
-  left: 57%;
+  left: 65%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 24%;
+  top: 1%;
   left: 51%;
   width: 52%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 10%;
+  top: 5%;
   left: 55%;
   width: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 10%;
-  left: 55%;
+  top: 6%;
+  left: 57%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h4][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat-3] {
   top: 10%;
@@ -3018,15 +3125,15 @@
   width: 40%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--eyewear[data-eyewear=goggles] {
-  top: 41%;
+  top: 36%;
   left: 62%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--eyewear[data-eyewear=goggles] {
-  top: 43%;
+  top: 36%;
   left: 65%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--eyewear[data-eyewear=goggles] {
-  top: 48%;
+  top: 37%;
   left: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--eyewear[data-eyewear=glasses] {
@@ -3035,16 +3142,20 @@
   width: 40%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--eyewear[data-eyewear=glasses] {
-  top: 41%;
+  top: 36%;
   left: 62%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--eyewear[data-eyewear=glasses] {
-  top: 43%;
+  top: 36%;
   left: 65%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--eyewear[data-eyewear=glasses] {
-  top: 48%;
+  top: 38%;
   left: 60%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--eyewear[data-eyewear=glasses] {
+  top: 44%;
+  left: 63%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--eyewear[data-eyewear=welding-mask] {
   top: 30%;
@@ -3053,88 +3164,90 @@
 }
 .avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--eyewear[data-eyewear=welding-mask] {
   width: 80%;
-  top: 25%;
+  top: 20%;
   left: 54%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--eyewear[data-eyewear=welding-mask] {
   width: 75%;
-  top: 25%;
+  top: 20%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--eyewear[data-eyewear=welding-mask] {
   width: 75%;
-  top: 30%;
+  top: 20%;
   left: 50%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--eyewear[data-eyewear=welding-mask] {
   width: 75%;
-  top: 30%;
+  top: 20%;
   left: 53%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--eyewear[data-eyewear=orange-mask] {
-  top: 30%;
+  top: 28%;
   left: 56%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--eyewear[data-eyewear=orange-mask] {
   width: 80%;
-  top: 25%;
-  left: 58%;
+  top: 16%;
+  left: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--eyewear[data-eyewear=orange-mask] {
   width: 75%;
-  top: 30%;
+  top: 21%;
   left: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--eyewear[data-eyewear=orange-mask] {
   width: 75%;
-  top: 35%;
-  left: 55%;
+  top: 23%;
+  left: 58%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--eyewear[data-eyewear=orange-mask] {
   width: 75%;
-  top: 34%;
-  left: 57%;
+  top: 28%;
+  left: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--eyewear[data-eyewear=orange-mask-2] {
-  top: 31.5%;
+  top: 30%;
   left: 59%;
+  width: 80%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--eyewear[data-eyewear=orange-mask-2] {
-  top: 25%;
+  top: 20%;
   left: 61%;
+  width: 100%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--eyewear[data-eyewear=orange-mask-2] {
-  top: 29%;
+  top: 23%;
   left: 63%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--eyewear[data-eyewear=orange-mask-2] {
-  top: 33%;
-  left: 58%;
+  top: 24%;
+  left: 61%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--eyewear[data-eyewear=orange-mask-2] {
-  top: 32%;
-  left: 59%;
+  top: 28%;
+  left: 62%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--feature[data-facial=feature-01] {
   top: 55%;
   left: 56%;
   width: 60%;
 }
-.avatar-customization__canvas[data-shape^=shape-04-h2] .avatar-layer--feature[data-facial=feature-01] {
-  top: 53%;
+.avatar-customization__canvas[data-shape^=shape-04-h1] .avatar-layer--feature[data-facial=feature-01] {
+  top: 50%;
   left: 60%;
   width: 60%;
 }
-.avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--facial[data-facial=feature-01] {
-  width: 75%;
-  top: 35%;
-  left: 55%;
+.avatar-customization__canvas[data-shape^=shape-04-h2] .avatar-layer--feature[data-facial=feature-01] {
+  top: 49%;
+  left: 60%;
+  width: 60%;
 }
-.avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--facial[data-facial=feature-01] {
+.avatar-customization__canvas[data-shape^=shape-04-h3] .avatar-layer--feature[data-facial=feature-01] {
+  top: 48%;
+  left: 55%;
   width: 75%;
-  top: 34%;
-  left: 57%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--feature[data-facial=feature-02] {
   top: 70%;
@@ -3148,33 +3261,37 @@
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--feature[data-facial=feature-03] {
   top: 52%;
-  left: 58%;
+  left: 50%;
   width: 40%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--feature[data-facial=feature-03] {
-  left: 63%;
-  top: 50%;
+  left: 60%;
+  top: 47%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--feature[data-facial=feature-03] {
   left: 55%;
-  top: 52%;
+  top: 45%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--feature[data-facial=feature-03] {
+  left: 55%;
+  top: 53%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--clothing[data-clothing=name-tag] {
-  top: 68%;
-  left: 54%;
+  top: 62%;
+  left: 50%;
   width: 35%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h1] .avatar-layer--clothing[data-clothing=name-tag] {
   display: none;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--clothing[data-clothing=name-tag] {
-  top: 68%;
-  left: 62%;
+  top: 60%;
+  left: 58%;
   width: 35%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--clothing[data-clothing=name-tag] {
-  top: 69%;
-  left: 59%;
+  top: 62%;
+  left: 58%;
   width: 35%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--accessories[data-accessories=blush] {
@@ -3193,10 +3310,13 @@
   max-height: 70px;
 }
 .avatar-customization__canvas[data-shape=shape-04-h2] .avatar-layer--accessories[data-accessories=blush] {
-  top: 46%;
+  top: 37%;
 }
 .avatar-customization__canvas[data-shape=shape-04-h3] .avatar-layer--accessories[data-accessories=blush] {
-  top: 47%;
+  top: 37%;
+}
+.avatar-customization__canvas[data-shape=shape-04-h4] .avatar-layer--accessories[data-accessories=blush] {
+  top: 36%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--accessories[data-accessories=beauty-spot] {
   top: 50%;
@@ -3225,19 +3345,21 @@
   max-height: 25px;
 }
 .avatar-customization__canvas[data-shape^=shape-04-h1] .avatar-layer--accessories[data-accessories=lashes-1] {
-  top: 33.5%;
-  left: 60%;
+  top: 32%;
+  left: 61%;
 }
 .avatar-customization__canvas[data-shape^=shape-04-h2] .avatar-layer--accessories[data-accessories=lashes-1] {
-  top: 37%;
-  left: 65%;
+  top: 32.5%;
+  left: 64%;
+  width: 39%;
 }
 .avatar-customization__canvas[data-shape^=shape-04-h3] .avatar-layer--accessories[data-accessories=lashes-1] {
-  top: 43%;
-  left: 54%;
+  top: 35%;
+  left: 61%;
+  width: 45%;
 }
 .avatar-customization__canvas[data-shape^=shape-04-h4] .avatar-layer--accessories[data-accessories=lashes-1] {
-  top: 40%;
+  top: 36%;
   left: 58%;
 }
 .avatar-customization__canvas[data-shape^=shape-04] .avatar-layer--accessories[data-accessories=lashes-2] {
@@ -5508,210 +5630,277 @@
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--shoes[data-shoes=shoe-02] {
   bottom: 3%;
-  left: -3%;
+  left: -1%;
   width: 52%;
   min-height: 16%;
   max-height: 20%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--shoes[data-shoes=shoe-03] {
   bottom: 2%;
-  left: -3%;
+  left: -1%;
   width: 52%;
   min-height: 16%;
   max-height: 20%;
 }
+.avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--shoes[data-shoes=shoe-01] {
+  left: -2%;
+  width: 80%;
+}
+.avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--shoes[data-shoes=shoe-02] {
+  left: -2%;
+  width: 60%;
+}
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--shoes[data-shoes=shoe-03] {
   left: -2%;
-  width: 54%;
+  width: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--shoes[data-shoes=shoe-01] {
-  left: 5%;
-}
-.avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--shoes[data-shoes=shoe-03] {
-  left: 5%;
+  left: 1%;
+  width: 65%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--shoes[data-shoes=shoe-02] {
-  left: 5%;
+  left: 1%;
+  width: 65%;
+}
+.avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--shoes[data-shoes=shoe-03] {
+  left: 1%;
+  width: 65%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3], .avatar-customization__canvas[data-shape=shape-08-h4] .avatar-layer--shoes[data-shoes=shoe-01] {
   left: -2.1%;
-  width: 47%;
+  width: 50%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--hair[data-hair=hair-01] {
-  top: 25%;
+  top: 3%;
   left: 58%;
   min-height: 50%;
   max-height: 80%;
   width: 110%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--hair[data-hair=hair-02] {
-  top: 9%;
+  top: -10%;
   left: 55%;
   min-height: 40%;
   max-height: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--hair[data-hair=hair-03] {
-  top: 9%;
+  top: -15%;
   left: 55%;
   width: 50%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--hair[data-hair=hair-04] {
-  top: 10%;
-  left: 54%;
+  top: -5%;
+  left: 57%;
   width: 95%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--hair[data-hair=hair-05] {
-  top: 8%;
+  top: -10%;
   left: 50%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--hair[data-hair=hair-06] {
-  top: 5%;
+  top: -18%;
   left: 51%;
   transform: translateX(-50%);
   min-height: 40%;
   max-height: 50%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--hair[data-hair=hair-07] {
-  top: 3%;
+  top: -15%;
   left: 38%;
   width: 95%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--hair[data-hair=hair-01] {
-  top: 20%;
+  top: -10%;
   left: 57%;
   width: 110%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--hair[data-hair=hair-02] {
-  top: 1%;
+  top: -20%;
+  left: 50%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--hair[data-hair=hair-03] {
-  top: 0%;
+  top: -30%;
+}
+.avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--hair[data-hair=hair-04] {
+  top: -20%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--hair[data-hair=hair-05] {
-  top: 0%;
+  top: -25%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--hair[data-hair=hair-06] {
-  top: -2%;
+  top: -30%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--hair[data-hair=hair-07] {
-  top: -2%;
+  top: -25%;
   left: 40%;
   width: 95%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--hair[data-hair=hair-01] {
   left: 60%;
+  top: -8%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--hair[data-hair=hair-02] {
-  top: 1%;
+  top: -20%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--hair[data-hair=hair-03] {
-  top: 0%;
+  top: -30%;
+}
+.avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--hair[data-hair=hair-04] {
+  top: -20%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--hair[data-hair=hair-05] {
-  top: 0%;
+  top: -20%;
   left: 52%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--hair[data-hair=hair-06] {
-  top: -2%;
+  top: -20%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--hair[data-hair=hair-07] {
-  top: -2%;
+  top: -20%;
   left: 40%;
   width: 95%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--hair[data-hair=hair-01] {
-  left: 53%;
-  top: 27%;
+  left: 57%;
+  top: 3%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--hair[data-hair=hair-02] {
-  top: 8%;
+  top: -10%;
   left: 52%;
 }
+.avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--hair[data-hair=hair-03] {
+  top: -20%;
+}
 .avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--hair[data-hair=hair-04] {
-  top: 13%;
+  top: -5%;
   left: 52%;
   width: 95%;
 }
+.avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--hair[data-hair=hair-05] {
+  top: -10%;
+  left: 52%;
+}
+.avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--hair[data-hair=hair-06] {
+  top: -20%;
+}
 .avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--hair[data-hair=hair-07] {
-  top: 6%;
+  top: -15%;
   left: 38%;
   width: 95%;
 }
+.avatar-customization__canvas[data-shape=shape-08-h4] .avatar-layer--hair[data-hair=hair-01] {
+  top: 2%;
+}
 .avatar-customization__canvas[data-shape=shape-08-h4] .avatar-layer--hair[data-hair=hair-02] {
-  top: 6%;
+  top: -10%;
+}
+.avatar-customization__canvas[data-shape=shape-08-h4] .avatar-layer--hair[data-hair=hair-03] {
+  top: -20%;
+}
+.avatar-customization__canvas[data-shape=shape-08-h4] .avatar-layer--hair[data-hair=hair-04] {
+  top: -3%;
+}
+.avatar-customization__canvas[data-shape=shape-08-h4] .avatar-layer--hair[data-hair=hair-05] {
+  top: -10%;
+}
+.avatar-customization__canvas[data-shape=shape-08-h4] .avatar-layer--hair[data-hair=hair-06] {
+  top: -20%;
+}
+.avatar-customization__canvas[data-shape=shape-08-h4] .avatar-layer--hair[data-hair=hair-07] {
+  top: -10%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--headwear[data-headwear=cap] {
-  top: 18%;
+  top: 1%;
   left: 51%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-08][data-hair=hair-01] .avatar-layer--headwear[data-headwear=cap] {
-  top: 10%;
+  top: 1%;
   left: 54%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-08][data-hair=hair-07] .avatar-layer--headwear[data-headwear=cap] {
-  top: 15%;
+  top: -2%;
   left: 54%;
   width: 65%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--headwear[data-headwear=cap] {
-  top: 10%;
+  top: -13%;
   left: 51%;
   width: 60%;
 }
+.avatar-customization__canvas[data-shape=shape-08-h1][data-hair=hair-01] .avatar-layer--headwear[data-headwear=cap] {
+  top: -13%;
+  left: 54%;
+}
 .avatar-customization__canvas[data-shape=shape-08-h1][data-hair=hair-07] .avatar-layer--headwear[data-headwear=cap] {
-  top: 8%;
+  top: -15%;
   left: 54%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--headwear[data-headwear=cap] {
-  top: 12%;
+  top: -10%;
   left: 53%;
   width: 60%;
 }
+.avatar-customization__canvas[data-shape=shape-08-h2][data-hair=hair-01] .avatar-layer--headwear[data-headwear=cap] {
+  top: -10%;
+  left: 54%;
+}
 .avatar-customization__canvas[data-shape=shape-08-h2][data-hair=hair-07] .avatar-layer--headwear[data-headwear=cap] {
-  top: 8%;
+  top: -9%;
   left: 54%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--headwear[data-headwear=cap] {
-  top: 21%;
+  top: 1%;
   left: 51%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--headwear[data-headwear=hard-hat] {
-  top: 10%;
+  top: -5%;
   left: 51%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-08][data-hair=hair-01] .avatar-layer--headwear[data-headwear=hard-hat] {
-  top: 4%;
+  top: -4%;
   left: 54%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-08][data-hair=hair-07] .avatar-layer--headwear[data-headwear=hard-hat] {
-  top: 2%;
-  left: 54%;
+  top: -8%;
+  left: 61%;
   width: 80%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--headwear[data-headwear=hard-hat] {
-  top: 2%;
+  top: -20%;
   left: 51%;
   width: 60%;
 }
+.avatar-customization__canvas[data-shape=shape-08-h1][data-hair=hair-01] .avatar-layer--headwear[data-headwear=hard-hat] {
+  top: -15%;
+  left: 63%;
+  width: 80%;
+}
 .avatar-customization__canvas[data-shape=shape-08-h1][data-hair=hair-07] .avatar-layer--headwear[data-headwear=hard-hat] {
-  top: -5%;
+  top: -15%;
+  left: 63%;
+  width: 80%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--headwear[data-headwear=hard-hat] {
-  top: 5%;
+  top: -20%;
   left: 52%;
   width: 60%;
 }
+.avatar-customization__canvas[data-shape=shape-08-h2][data-hair=hair-01] .avatar-layer--headwear[data-headwear=hard-hat] {
+  top: -13%;
+  left: 63%;
+}
 .avatar-customization__canvas[data-shape=shape-08-h2][data-hair=hair-07] .avatar-layer--headwear[data-headwear=hard-hat] {
-  top: -5%;
+  top: -10%;
+  left: 63%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--headwear[data-headwear=hard-hat] {
-  top: 13%;
+  top: -10%;
   left: 50%;
   width: 60%;
 }
@@ -5721,7 +5910,7 @@
   width: 80%;
 }
 .avatar-customization__canvas[data-shape=shape-08][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 5%;
+  top: -5%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-08][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat] {
@@ -5729,275 +5918,287 @@
   left: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 4%;
+  top: -15%;
   left: 50%;
   width: 90%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 0%;
+  top: -15%;
   left: 57%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 2%;
+  top: -15%;
   left: 57%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 6%;
+  top: -14%;
   left: 54%;
   width: 90%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 6%;
+  top: -13%;
   left: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 4%;
+  top: -10%;
   left: 57%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 14%;
+  top: -8%;
   left: 52%;
   width: 90%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 8%;
+  top: 1%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 8%;
+  top: -2%;
   left: 55%;
 }
+.avatar-customization__canvas[data-shape=shape-08-h4] .avatar-layer--headwear[data-headwear=round-hat] {
+  top: -1%;
+  left: 52%;
+  width: 90%;
+}
 .avatar-customization__canvas[data-shape=shape-08-h4][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 6%;
+  top: -3%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h4][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat] {
-  top: 6%;
+  top: 3%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--headwear[data-headwear=round-hat-2] {
-  top: 10%;
-  left: 52%;
+  top: -3%;
+  left: 55%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-08][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat-2] {
-  top: 5%;
+  top: 1%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape^=shape-08][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat-2] {
-  top: 5%;
+  top: 1%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--headwear[data-headwear=round-hat-2] {
-  top: 4%;
+  top: -15%;
   left: 54%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat-2] {
-  top: 0%;
+  top: -10%;
   left: 57%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat-2] {
-  top: 2%;
+  top: -14%;
   left: 57%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--headwear[data-headwear=round-hat-2] {
-  left: 54%;
+  left: 57%;
   width: 60%;
+  top: -10%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat-2] {
-  top: 6%;
+  top: -6%;
   left: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat-2] {
-  top: 4%;
+  top: -4%;
   left: 57%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--headwear[data-headwear=round-hat-2] {
-  top: 15%;
+  top: -5%;
   left: 52%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat-2] {
-  top: 8%;
+  top: 1%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat-2] {
-  top: 8%;
+  top: -1%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 20%;
+  top: 2%;
   left: 52%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-08][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 15%;
+  top: -3%;
   left: 54%;
 }
 .avatar-customization__canvas[data-shape=shape-08][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 12%;
+  top: -3%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 10%;
+  top: -15%;
   left: 53%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 9%;
+  top: -15%;
   left: 56%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 5%;
+  top: -13%;
   left: 57%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--headwear[data-headwear=round-hat-3] {
   left: 54%;
-  top: 15%;
+  top: -15%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 10%;
+  top: -13%;
   left: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 4%;
+  top: -9%;
   left: 57%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 24%;
+  top: -7%;
   left: 51%;
   width: 52%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 10%;
+  top: -5%;
   left: 55%;
   width: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 10%;
+  top: -5%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h4][data-hair=hair-01] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 10%;
+  top: -5%;
   left: 60%;
   width: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h4][data-hair=hair-07] .avatar-layer--headwear[data-headwear=round-hat-3] {
-  top: 10%;
+  top: 1%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--eyewear[data-eyewear=goggles] {
-  top: 45%;
+  top: 37%;
   left: 61%;
   width: 40%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--eyewear[data-eyewear=goggles] {
-  top: 41%;
+  top: 28%;
   left: 62%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--eyewear[data-eyewear=goggles] {
-  top: 43%;
-  left: 65%;
-}
-.avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--eyewear[data-eyewear=goggles] {
-  top: 48%;
+  top: 28%;
   left: 60%;
 }
+.avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--eyewear[data-eyewear=goggles] {
+  top: 36%;
+  left: 55%;
+}
+.avatar-customization__canvas[data-shape=shape-08-h4] .avatar-layer--eyewear[data-eyewear=goggles] {
+  top: 36%;
+  left: 57%;
+}
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--eyewear[data-eyewear=glasses] {
-  top: 45%;
-  left: 61%;
+  top: 36%;
+  left: 56%;
   width: 40%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--eyewear[data-eyewear=glasses] {
-  top: 41%;
-  left: 62%;
-}
-.avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--eyewear[data-eyewear=glasses] {
-  top: 43%;
-  left: 65%;
-}
-.avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--eyewear[data-eyewear=glasses] {
-  top: 48%;
+  top: 28%;
   left: 60%;
 }
+.avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--eyewear[data-eyewear=glasses] {
+  top: 28%;
+  left: 60%;
+}
+.avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--eyewear[data-eyewear=glasses] {
+  top: 35%;
+  left: 56%;
+}
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--eyewear[data-eyewear=welding-mask] {
-  top: 30%;
+  top: 20%;
   left: 56%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--eyewear[data-eyewear=welding-mask] {
   width: 80%;
-  top: 25%;
+  top: 10%;
   left: 54%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--eyewear[data-eyewear=welding-mask] {
   width: 75%;
-  top: 25%;
+  top: 10%;
   left: 55%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--eyewear[data-eyewear=welding-mask] {
   width: 75%;
-  top: 30%;
+  top: 10%;
   left: 50%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h4] .avatar-layer--eyewear[data-eyewear=welding-mask] {
   width: 75%;
-  top: 30%;
+  top: 10%;
   left: 53%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--eyewear[data-eyewear=orange-mask] {
-  top: 30%;
+  top: 20%;
   left: 56%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--eyewear[data-eyewear=orange-mask] {
   width: 80%;
-  top: 25%;
+  top: 12%;
   left: 58%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--eyewear[data-eyewear=orange-mask] {
   width: 75%;
-  top: 30%;
-  left: 60%;
+  top: 15%;
+  left: 57%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--eyewear[data-eyewear=orange-mask] {
   width: 75%;
-  top: 35%;
-  left: 55%;
+  top: 20%;
+  left: 53%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h4] .avatar-layer--eyewear[data-eyewear=orange-mask] {
   width: 75%;
-  top: 34%;
+  top: 23%;
   left: 57%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--eyewear[data-eyewear=orange-mask-2] {
-  top: 31.5%;
+  top: 22.5%;
   left: 59%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--eyewear[data-eyewear=orange-mask-2] {
-  top: 25%;
-  left: 61%;
+  top: 15%;
+  left: 58%;
+  width: 100%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--eyewear[data-eyewear=orange-mask-2] {
-  top: 29%;
-  left: 63%;
+  top: 16%;
+  left: 60%;
+  width: 120%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--eyewear[data-eyewear=orange-mask-2] {
-  top: 33%;
-  left: 58%;
+  top: 22%;
+  left: 56%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h4] .avatar-layer--eyewear[data-eyewear=orange-mask-2] {
-  top: 32%;
+  top: 22%;
   left: 59%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--feature[data-facial=feature-01] {
-  top: 55%;
+  top: 47%;
   left: 56%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape^=shape-08-h2] .avatar-layer--feature[data-facial=feature-01] {
-  top: 53%;
-  left: 60%;
+  top: 43%;
+  left: 55%;
   width: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--facial[data-facial=feature-01] {
@@ -6007,7 +6208,7 @@
 }
 .avatar-customization__canvas[data-shape=shape-08-h4] .avatar-layer--facial[data-facial=feature-01] {
   width: 75%;
-  top: 34%;
+  top: 39%;
   left: 57%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--feature[data-facial=feature-02] {
@@ -6021,38 +6222,38 @@
   left: 57%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--feature[data-facial=feature-03] {
-  top: 52%;
-  left: 58%;
+  top: 44%;
+  left: 51%;
   width: 40%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--feature[data-facial=feature-03] {
-  left: 63%;
-  top: 50%;
+  left: 53%;
+  top: 40%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--feature[data-facial=feature-03] {
-  left: 55%;
-  top: 52%;
+  left: 50%;
+  top: 42%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--clothing[data-clothing=name-tag] {
-  top: 68%;
-  left: 54%;
+  top: 58%;
+  left: 50%;
   width: 35%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h1] .avatar-layer--clothing[data-clothing=name-tag] {
   display: none;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--clothing[data-clothing=name-tag] {
-  top: 68%;
-  left: 62%;
+  top: 58%;
+  left: 49%;
   width: 35%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h4] .avatar-layer--clothing[data-clothing=name-tag] {
-  top: 69%;
-  left: 59%;
+  top: 62%;
+  left: 50%;
   width: 35%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--accessories[data-accessories=blush] {
-  top: 45%;
+  top: 35%;
   left: 55%;
   width: 150%;
   min-height: 40px;
@@ -6062,15 +6263,16 @@
   display: none;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--accessories[data-accessories=blush] {
-  top: 28%;
+  top: 18%;
   left: 62%;
   max-height: 70px;
 }
 .avatar-customization__canvas[data-shape=shape-08-h2] .avatar-layer--accessories[data-accessories=blush] {
-  top: 46%;
+  top: 33%;
+  left: 60%;
 }
 .avatar-customization__canvas[data-shape=shape-08-h3] .avatar-layer--accessories[data-accessories=blush] {
-  top: 47%;
+  top: 33%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--accessories[data-accessories=beauty-spot] {
   top: 50%;
@@ -6092,27 +6294,27 @@
   left: 50%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--accessories[data-accessories=lashes-1] {
-  top: 40%;
-  left: 57%;
+  top: 32%;
+  left: 53%;
   width: 35%;
   min-height: 15px;
   max-height: 25px;
 }
 .avatar-customization__canvas[data-shape^=shape-08-h1] .avatar-layer--accessories[data-accessories=lashes-1] {
-  top: 33.5%;
-  left: 60%;
+  top: 25%;
+  left: 56%;
 }
 .avatar-customization__canvas[data-shape^=shape-08-h2] .avatar-layer--accessories[data-accessories=lashes-1] {
-  top: 37%;
-  left: 65%;
+  top: 27%;
+  left: 55%;
 }
 .avatar-customization__canvas[data-shape^=shape-08-h3] .avatar-layer--accessories[data-accessories=lashes-1] {
-  top: 43%;
-  left: 54%;
+  top: 32%;
+  left: 50%;
 }
 .avatar-customization__canvas[data-shape^=shape-08-h4] .avatar-layer--accessories[data-accessories=lashes-1] {
-  top: 40%;
-  left: 58%;
+  top: 28%;
+  left: 54%;
 }
 .avatar-customization__canvas[data-shape^=shape-08] .avatar-layer--accessories[data-accessories=lashes-2] {
   top: 42%;
@@ -6816,6 +7018,125 @@
   top: 45%;
   left: 56%;
   width: 80%;
+}
+
+.save-success-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #FE8861;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem 1rem 1rem 0.5rem;
+}
+.save-success-modal__card {
+  background-color: #fffdf4;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 400px;
+  padding: 2rem 1.5rem;
+  position: relative;
+  box-shadow: 8px 8px #3d190d;
+}
+.save-success-modal__close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #652a15;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.15s ease;
+  line-height: 1;
+}
+.save-success-modal__close:hover {
+  background-color: rgba(254, 77, 19, 0.1);
+}
+.save-success-modal__title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #652a15;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+.save-success-modal__preview {
+  background-color: #FFF8E7;
+  border: 2px solid #e6a909;
+  border-radius: 50%;
+  width: 240px;
+  height: 240px;
+  margin: 0 auto 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.save-success-modal__preview > * {
+  max-width: 100%;
+  max-height: 100%;
+  transform: translate(0.5rem, 1.6rem) scale(0.9);
+}
+.save-success-modal__message {
+  text-align: center;
+  color: #652a15;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+.save-success-modal__message p {
+  margin-bottom: 0.75rem;
+}
+.save-success-modal__message p:last-child {
+  margin-bottom: 0;
+}
+.save-success-modal__message--emphasis {
+  font-style: italic;
+}
+.save-success-modal__message--bold {
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-top: 1rem;
+  color: #FE4D13;
+}
+.save-success-modal__link {
+  color: #fe4d13;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.15s ease;
+}
+.save-success-modal__link:hover {
+  color: #e5460f;
+  text-decoration: underline;
+}
+.save-success-modal__button {
+  width: 100%;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #C40000;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+.save-success-modal__button:hover {
+  background-color: #e5460f;
+  transform: translateY(-1px);
+}
+.save-success-modal__button:active {
+  transform: translateY(0);
 }
 
 * {
