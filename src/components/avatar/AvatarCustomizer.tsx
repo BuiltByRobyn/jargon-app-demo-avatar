@@ -68,7 +68,7 @@ const tabs: Tab[] = [
 export function AvatarCustomizer({ context = 'profile', onSave: onSaveCallback }: AvatarCustomizerProps = {}) {
   const [isLoading] = useState(false);
   const [isSaving, setIsSaving] = useState(false);
-  const [userName, setUserName] = useState('Demo User');
+  const [userName, setUserName] = useState('Rocky');
 
   const [activeTab, setActiveTab] = useState<TabId>('body');
   const [config, setConfig] = useState<AvatarConfig>({
@@ -135,11 +135,9 @@ export function AvatarCustomizer({ context = 'profile', onSave: onSaveCallback }
   const canvasElement = document.querySelector('.avatar-customization__preview') as HTMLElement;
   if (canvasElement) {
     try {
-      // Get the current dimensions
       const rect = canvasElement.getBoundingClientRect();
       
-      // Multiply by a scale factor for higher resolution (2x, 3x, or 4x)
-      const scale = 3; // Adjust this value for quality vs file size
+      const scale = 3; 
       
       const dataUrl = await domtoimage.toJpeg(canvasElement, {
         quality: 1,
@@ -155,7 +153,7 @@ export function AvatarCustomizer({ context = 'profile', onSave: onSaveCallback }
       });
 
       const link = document.createElement('a');
-      link.download = `${userName.replace(/\s+/g, '-')}-rocky.jpg`;
+      link.download = `${userName.replace(/\s+/g, '-')}-avatar.jpg`;
       link.href = dataUrl;
       link.click();
     } catch (error) {
@@ -465,7 +463,7 @@ export function AvatarCustomizer({ context = 'profile', onSave: onSaveCallback }
 
       <div className="avatar-customization__input-container">
         <label className="avatar-customization__input-label" htmlFor="avatarName">
-          Your Name
+          Enter Your Name:
         </label>
         <input
           id="avatarName"
