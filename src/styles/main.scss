@@ -1,0 +1,23 @@
+@use 'variables' as *;
+@use 'app';
+@use 'avatarCustomization/avatarCustomization';
+@use 'avatarCustomization/body1/body1';
+@use 'avatarCustomization/body2/body2';
+@use 'avatarCustomization/body3/body3';
+@use 'avatarCustomization/body4/body4';
+@use 'avatarCustomization/body5/body5';
+@use 'avatarCustomization/body6/body6';
+@use 'avatarCustomization/body7/body7';
+@use 'avatarCustomization/body8/body8';
+@use 'avatarCustomization/body9/body9';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}

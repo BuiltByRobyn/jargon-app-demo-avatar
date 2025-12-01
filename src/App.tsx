@@ -1,0 +1,19 @@
+import { AvatarCustomizer } from './components/avatar/AvatarCustomizer'
+import type { AvatarConfig } from './types/avatar'
+
+function App() {
+  const handleSave = (config: AvatarConfig) => {
+    console.log('Avatar saved:', config)
+  }
+
+  return (
+    <div className="app">
+      <div className="app__container">
+        <h1 className="app__title">Create your own Rocky!</h1>
+        <AvatarCustomizer onSave={handleSave} />
+      </div>
+    </div>
+  )
+}
+
+export default App

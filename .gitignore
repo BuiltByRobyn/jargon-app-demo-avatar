@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.env
+dotenv
+env
+.claude
+
+node_modules
+dist
+dist-ssr
+*.local
+.env
+dotenv
+env
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.history/
+
+.env
+dotenv
+env
+
+# Avatar sprite backup
+public/avatar-sprites.backup.svg
