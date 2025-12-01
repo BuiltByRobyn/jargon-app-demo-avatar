@@ -10,16 +10,16 @@
   background: #fffdf4;
   max-width: 480px;
   width: 100%;
-  padding: 2rem 1rem;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  padding: 2rem 0;
 }
 
 .app__title {
-  text-align: center;
-  margin-bottom: 2rem;
-  color: #333;
-  font-size: 2rem;
-  font-weight: 700;
+  text-align: left;
+  color: #6F2E17;
+  font-size: 24px;
+  font-weight: 600;
+  padding: 2rem 1rem;
 }
 
 .avatar-customization {

@@ -9,6 +9,7 @@ function App() {
   return (
     <div className="app">
       <div className="app__container">
+        <img src="/jargonLogo.svg" alt="Jargon Logo" />
         <h1 className="app__title">Create your own Rocky!</h1>
         <AvatarCustomizer onSave={handleSave} />
       </div>
