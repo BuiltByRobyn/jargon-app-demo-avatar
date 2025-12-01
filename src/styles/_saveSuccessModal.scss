@@ -1,0 +1,134 @@
+.save-success-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #FE8861;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem 1rem 1rem 0.5rem;
+
+  &__card {
+    background-color: #fffdf4;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 400px;
+    padding: 2rem 1.5rem;
+    position: relative;
+    box-shadow: 8px 8px #3d190d;
+  }
+
+  &__close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: #652a15;
+    cursor: pointer;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: background-color 0.15s ease;
+    line-height: 1;
+
+    &:hover {
+      background-color: rgba(254, 77, 19, 0.1);
+    }
+  }
+
+  &__title {
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: #652a15;
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+
+  &__preview {
+    background-color: #FFF8E7;
+    border: 2px solid #e6a909;
+    border-radius: 50%;
+    width: 240px;
+    height: 240px;
+    margin: 0 auto 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+
+    > * {
+      max-width: 100%;
+      max-height: 100%;
+      transform: translate(0.5rem, 1.6rem) scale(0.9);
+    }
+  }
+
+  &__message {
+    text-align: center;
+    color: #652a15;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+
+    p {
+      margin-bottom: 0.75rem;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+
+    &--emphasis {
+      font-style: italic;
+    }
+
+    &--bold {
+      font-weight: 700;
+      font-size: 1.5rem;
+      margin-top: 1rem;
+      color: #FE4D13;
+    }
+  }
+
+  &__link {
+    color: #fe4d13;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.15s ease;
+
+    &:hover {
+      color: #e5460f;
+      text-decoration: underline;
+    }
+  }
+
+  &__button {
+    width: 100%;
+    padding: 0.9rem;
+    border: none;
+    border-radius: 8px;
+    background-color: transparent;
+    color: #C40000;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.15s ease;
+
+    &:hover {
+      background-color: #e5460f;
+      transform: translateY(-1px);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+}

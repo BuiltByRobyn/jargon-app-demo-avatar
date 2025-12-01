@@ -4,6 +4,7 @@ import { avatarOptions } from './Avatar';
 import { AvatarDisplay } from './AvatarDisplay';
 import { AvatarSprite } from './AvatarSprite';
 import { getBodyViewBox } from './bodyViewBoxes';
+import { SaveSuccessModal } from './SaveSuccessModal';
 import type { AvatarConfig, AvatarCustomizerProps, Tab, TabId } from '../../types/avatar';
 
 const BODY_COLOR_CLASSES = [
@@ -77,7 +78,7 @@ export function AvatarCustomizer({ context = 'profile', onSave: onSaveCallback }
     expression: 'body-1-h1',
   });
   const [selectedBody, setSelectedBody] = useState('body-1');
-  const [saveSuccess, setSaveSuccess] = useState(false);
+  const [showModal, setShowModal] = useState(false);
 
   const updateConfig = (key: keyof AvatarConfig, value: string | undefined) => {
     setConfig(prev => ({
@@ -163,8 +164,7 @@ export function AvatarCustomizer({ context = 'profile', onSave: onSaveCallback }
 
   setTimeout(() => {
     setIsSaving(false);
-    setSaveSuccess(true);
-    setTimeout(() => setSaveSuccess(false), 3000);
+    setShowModal(true);
     if (onSaveCallback) {
       onSaveCallback(config);
     }
@@ -532,13 +532,7 @@ export function AvatarCustomizer({ context = 'profile', onSave: onSaveCallback }
         onClick={handleSave}
         disabled={isSaving}
       >
-        {isSaving
-          ? 'Saving...'
-          : saveSuccess
-          ? 'Saved!'
-          : context === 'onboarding'
-          ? 'Next'
-          : 'Save'}
+        {isSaving ? 'Saving...' : 'Save'}
       </button>
 
       <button
@@ -548,6 +542,12 @@ export function AvatarCustomizer({ context = 'profile', onSave: onSaveCallback }
       >
         Reset Accessories
       </button>
+
+      <SaveSuccessModal
+        isOpen={showModal}
+        onClose={() => setShowModal(false)}
+        config={config}
+      />
     </div>
   );
 }
