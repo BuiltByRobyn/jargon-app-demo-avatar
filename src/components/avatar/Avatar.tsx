@@ -199,10 +199,9 @@ export function Avatar({ config, size = 100, className = '', renderMode = 'svg' 
         )}
 
         {config.accessories && (
-          <InlinedLayer
+          <AvatarSprite
             spriteId={config.accessories}
             className="avatar-layer avatar-layer--accessories"
-            viewBox={getAccessoryViewBox(config.accessories)}
             dataAttributes={{ 'data-accessories': config.accessories }}
           />
         )}
