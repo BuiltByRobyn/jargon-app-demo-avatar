@@ -13,7 +13,32 @@ async function fetchSymbolContent(symbolId: string): Promise<string | null> {
     const doc = parser.parseFromString(svgText, 'image/svg+xml');
     const symbol = doc.getElementById(symbolId);
     if (!symbol) return null;
-    return symbol.innerHTML;
+
+    const clonedSymbol = symbol.cloneNode(true) as Element;
+    const useElements = clonedSymbol.querySelectorAll('use');
+
+    useElements.forEach(useEl => {
+      const href = useEl.getAttribute('xlink:href') || useEl.getAttribute('href');
+      if (href && href.startsWith('#')) {
+        const refId = href.substring(1);
+        const refElement = doc.getElementById(refId);
+
+        if (refElement) {
+          const clone = refElement.cloneNode(true) as Element;
+          const transform = useEl.getAttribute('transform');
+          if (transform) {
+            const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+            g.setAttribute('transform', transform);
+            g.appendChild(clone);
+            useEl.replaceWith(g);
+          } else {
+            useEl.replaceWith(clone);
+          }
+        }
+      }
+    });
+
+    return clonedSymbol.innerHTML;
   } catch (error) {
     console.error('Failed to fetch symbol:', error);
     return null;
@@ -199,9 +224,10 @@ export function Avatar({ config, size = 100, className = '', renderMode = 'svg' 
         )}
 
         {config.accessories && (
-          <AvatarSprite
+          <InlinedLayer
             spriteId={config.accessories}
             className="avatar-layer avatar-layer--accessories"
+            viewBox={getAccessoryViewBox(config.accessories)}
             dataAttributes={{ 'data-accessories': config.accessories }}
           />
         )}
