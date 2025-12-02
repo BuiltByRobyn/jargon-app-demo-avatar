@@ -20,6 +20,16 @@ async function fetchSymbolContent(symbolId: string): Promise<string | null> {
   }
 }
 
+function getSimpleHairPalette(hairColor: string) {
+  const palettes: Record<string, { base: string; highlight: string }> = {
+    '#512e14': { base: '#512e14', highlight: '#5b3319' },
+    '#000000': { base: '#1a1a1a', highlight: '#333333' },
+    '#FF6B35': { base: '#FF6B35', highlight: '#FF8856' },
+    '#ffba0a': { base: '#ffba0a', highlight: '#FFD147' }
+  };
+  return palettes[hairColor] || palettes['#512e14'];
+}
+
 function InlinedLayer({ spriteId, className, viewBox, dataAttributes }: {
   spriteId: string;
   className: string;
@@ -33,6 +43,49 @@ function InlinedLayer({ spriteId, className, viewBox, dataAttributes }: {
       if (result) setContent(result);
     });
   }, [spriteId]);
+
+  if (!content) return null;
+
+  return (
+    <svg
+      className={className}
+      viewBox={viewBox}
+      dangerouslySetInnerHTML={{ __html: content }}
+      {...dataAttributes}
+    />
+  );
+}
+
+function ColoredHairLayer({ spriteId, className, viewBox, dataAttributes, hairColor }: {
+  spriteId: string;
+  className: string;
+  viewBox: string;
+  dataAttributes?: Record<string, string>;
+  hairColor?: string;
+}) {
+  const [content, setContent] = useState<string>('');
+
+  useEffect(() => {
+    fetchSymbolContent(spriteId).then(result => {
+      if (result) {
+        const color = hairColor || '#512e14';
+        const palette = getSimpleHairPalette(color);
+
+        let coloredContent = result;
+        const colorMappings = {
+          '#512e14': palette.base,
+          '#5b3319': palette.highlight
+        };
+
+        Object.entries(colorMappings).forEach(([original, replacement]) => {
+          const regex = new RegExp(`fill="${original}"`, 'g');
+          coloredContent = coloredContent.replace(regex, `fill="${replacement}"`);
+        });
+
+        setContent(coloredContent);
+      }
+    });
+  }, [spriteId, hairColor]);
 
   if (!content) return null;
 
@@ -102,20 +155,22 @@ export function Avatar({ config, size = 100, className = '', renderMode = 'svg' 
         )}
 
         {config.hair && (
-          <InlinedLayer
+          <ColoredHairLayer
             spriteId={config.hair}
             className="avatar-layer avatar-layer--hair"
             viewBox={getAccessoryViewBox(config.hair)}
             dataAttributes={hairDataId ? { 'data-hair': hairDataId } : undefined}
+            hairColor={config.hairColor}
           />
         )}
 
         {config.facial && (
-          <InlinedLayer
+          <ColoredHairLayer
             spriteId={config.facial}
             className="avatar-layer avatar-layer--feature"
             viewBox={getAccessoryViewBox(config.facial)}
             dataAttributes={{ 'data-facial': toDataAttributeId(config.facial, 'facial') }}
+            hairColor={config.hairColor}
           />
         )}
 
@@ -257,10 +312,16 @@ export const avatarOptions = {
     '#a29f89', 
     '#8c887a', 
     '#7e7c6b', 
-    '#c2c2c2', 
-    '#616161', 
-    '#b2bceb', 
-    '#3953cd',  
+    '#c2c2c2',
+    '#616161',
+    '#b2bceb',
+    '#3953cd',
+  ],
+  hairColors: [
+    '#512e14',
+    '#000000',
+    '#FF6B35',
+    '#ffba0a'
   ]
 };
 

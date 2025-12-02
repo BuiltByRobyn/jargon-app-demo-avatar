@@ -75,6 +75,7 @@ export function AvatarCustomizer({ onSave: onSaveCallback }: AvatarCustomizerPro
   const [config, setConfig] = useState<AvatarConfig>({
     body: 'body-1',
     bodyColor: '#ffba0a',
+    hairColor: '#512e14',
     expression: 'body-1-h1',
   });
   const [selectedBody, setSelectedBody] = useState('body-1');
@@ -90,21 +91,24 @@ export function AvatarCustomizer({ onSave: onSaveCallback }: AvatarCustomizerPro
   useEffect(() => {
     const noHairHeadwear = config.headwear &&
       (config.headwear === 'round-hat' ||
-       config.headwear === 'round-hat-2' ||
-       config.headwear === 'round-hat-3');
+       config.headwear === 'round-hat-2');
     const noHairEyewear = config.eyewear &&
       (config.eyewear === 'orange-mask' || config.eyewear === 'orange-mask-2');
 
     const restrictiveHeadwear = config.headwear &&
-      (config.headwear === 'hard-hat' || config.headwear === 'cap');
+      (config.headwear === 'hard-hat' ||
+       config.headwear === 'cap' ||
+       config.headwear === 'round-hat-3');
 
     if ((noHairHeadwear || noHairEyewear) && config.hair) {
       updateConfig('hair', undefined);
     }
 
     if (restrictiveHeadwear && config.hair &&
-        config.hair !== 'hair-1' && config.hair !== 'hair-7') {
-      updateConfig('hair', 'hair-1');
+        config.hair !== 'hair-1' &&
+        config.hair !== 'hair-5' &&
+        config.hair !== 'hair-7') {
+      updateConfig('hair', undefined);
     }
   }, [config.headwear, config.eyewear, config.hair]);
 
@@ -207,8 +211,7 @@ export function AvatarCustomizer({ onSave: onSaveCallback }: AvatarCustomizerPro
       case 'hair':
         const noHairHeadwear = config.headwear &&
           (config.headwear === 'round-hat' ||
-           config.headwear === 'round-hat-2' ||
-           config.headwear === 'round-hat-3');
+           config.headwear === 'round-hat-2');
         const noHairEyewear = config.eyewear &&
           (config.eyewear === 'orange-mask' || config.eyewear === 'orange-mask-2');
 
@@ -216,9 +219,11 @@ export function AvatarCustomizer({ onSave: onSaveCallback }: AvatarCustomizerPro
           var hairOptions: string[] = [];
         } else {
           const restrictiveHeadwear = config.headwear &&
-            (config.headwear === 'hard-hat' || config.headwear === 'cap');
+            (config.headwear === 'hard-hat' ||
+             config.headwear === 'cap' ||
+             config.headwear === 'round-hat-3');
           var hairOptions = restrictiveHeadwear
-            ? avatarOptions.hair.filter(id => id === 'hair-1' || id === 'hair-7')
+            ? avatarOptions.hair.filter(id => id === 'hair-1' || id === 'hair-5' || id === 'hair-7')
             : avatarOptions.hair;
         }
         const facialOptions = (config.expression && config.expression.includes('-h1'))
@@ -231,7 +236,13 @@ export function AvatarCustomizer({ onSave: onSaveCallback }: AvatarCustomizerPro
           ...hairOptions.map(id => ({ id, label: id })),
           { id: '__subtitle__facial__', label: 'Facial Hair', isSubtitle: true },
           { id: 'none-facial', label: 'None', category: 'facial' as const },
-          ...facialOptions.map(id => ({ id, label: id, category: 'facial' as const }))
+          ...facialOptions.map(id => ({ id, label: id, category: 'facial' as const })),
+          { id: '__subtitle__haircolor__', label: 'Hair Color', isSubtitle: true },
+          ...avatarOptions.hairColors.map(color => ({
+            id: color,
+            label: color,
+            category: 'hairColor' as const
+          }))
         ];
       case 'accessories':
         const eyewearOptions = avatarOptions.eyewear.filter(id => id !== 'orange-mask' && id !== 'orange-mask-2');
@@ -260,7 +271,7 @@ export function AvatarCustomizer({ onSave: onSaveCallback }: AvatarCustomizerPro
     }
   }, [activeTab, selectedBody, config.headwear, config.facial, config.expression]);
 
-  const handleOptionSelect = (optionId: string, category?: 'eyewear' | 'facial' | 'headwear' | 'clothing' | 'shoes' | 'accessories') => {
+  const handleOptionSelect = (optionId: string, category?: 'eyewear' | 'facial' | 'headwear' | 'clothing' | 'shoes' | 'accessories' | 'hairColor') => {
     if (optionId.startsWith('__subtitle__')) {
       return;
     }
@@ -303,6 +314,8 @@ export function AvatarCustomizer({ onSave: onSaveCallback }: AvatarCustomizerPro
     } else if (activeTab === 'hair') {
       if (category === 'facial') {
         updateConfig('facial', optionId);
+      } else if (category === 'hairColor') {
+        updateConfig('hairColor', optionId);
       } else {
         updateConfig('hair', optionId);
       }
@@ -332,7 +345,7 @@ export function AvatarCustomizer({ onSave: onSaveCallback }: AvatarCustomizerPro
     }
   };
 
-  const isSelected = (optionId: string, category?: 'eyewear' | 'facial' | 'headwear' | 'clothing' | 'shoes' | 'accessories') => {
+  const isSelected = (optionId: string, category?: 'eyewear' | 'facial' | 'headwear' | 'clothing' | 'shoes' | 'accessories' | 'hairColor') => {
     if (activeTab === 'body') {
       if (optionId.startsWith('#')) {
         return config.bodyColor === optionId;
@@ -382,6 +395,8 @@ export function AvatarCustomizer({ onSave: onSaveCallback }: AvatarCustomizerPro
         }
       } else if (category === 'facial') {
         return config.facial === optionId;
+      } else if (category === 'hairColor') {
+        return config.hairColor === optionId;
       } else {
         return config.hair === optionId;
       }

@@ -9,6 +9,7 @@ export interface AvatarConfig {
   shoes?: string;
   accessories?: string;
   bodyColor?: string;
+  hairColor?: string;
   unlockedItems?: string[];
 }
 
@@ -70,6 +71,7 @@ export interface AvatarOptions {
   shoes: string[];
   accessories: string[];
   bodyColors: string[];
+  hairColors: string[];
 }
 
 export interface AvatarOptionItem {
