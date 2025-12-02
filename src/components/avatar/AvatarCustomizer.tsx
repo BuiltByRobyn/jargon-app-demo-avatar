@@ -12,6 +12,51 @@ const BODY_COLOR_CLASSES = [
   'st25', 'st26', 'st27', 'st30', 'st31', 'st32', 'st33', 'st34', 'st49'
 ];
 
+async function fetchColoredHair(symbolId: string, hairColor: string, isFacial: boolean = false): Promise<{ content: string; viewBox: string } | null> {
+  try {
+    const response = await fetch('/avatar-sprites.svg');
+    const svgText = await response.text();
+    const parser = new DOMParser();
+    const doc = parser.parseFromString(svgText, 'image/svg+xml');
+    const symbol = doc.getElementById(symbolId);
+    if (!symbol) return null;
+
+    let content = symbol.innerHTML;
+    const viewBox = symbol.getAttribute('viewBox') || '0 0 300 300';
+
+    const palette = getSimpleHairPalette(hairColor);
+
+    const colorMappings = isFacial ? {
+      '#512e14': palette.base,
+      '#5b3319': palette.highlight,
+      '#602d0b': palette.base
+    } : {
+      '#512e14': palette.base,
+      '#5b3319': palette.highlight
+    };
+
+    Object.entries(colorMappings).forEach(([original, replacement]) => {
+      const regex = new RegExp(`fill="${original}"`, 'g');
+      content = content.replace(regex, `fill="${replacement}"`);
+    });
+
+    return { content, viewBox };
+  } catch (error) {
+    console.error('Failed to fetch hair symbol:', error);
+    return null;
+  }
+}
+
+function getSimpleHairPalette(hairColor: string) {
+  const palettes: Record<string, { base: string; highlight: string }> = {
+    '#512e14': { base: '#512e14', highlight: '#5b3319' },
+    '#000000': { base: '#1a1a1a', highlight: '#333333' },
+    '#FF6B35': { base: '#FF6B35', highlight: '#FF8856' },
+    '#ffba0a': { base: '#ffba0a', highlight: '#FFD147' }
+  };
+  return palettes[hairColor] || palettes['#512e14'];
+}
+
 async function fetchColoredSymbol(symbolId: string, bodyColor: string): Promise<string | null> {
   try {
     const response = await fetch('/avatar-sprites.svg');
@@ -32,6 +77,31 @@ async function fetchColoredSymbol(symbolId: string, bodyColor: string): Promise<
     console.error('Failed to fetch symbol:', error);
     return null;
   }
+}
+
+function HairPreview({ spriteId, hairColor, className, isFacial = false }: {
+  spriteId: string;
+  hairColor: string;
+  className: string;
+  isFacial?: boolean;
+}) {
+  const [data, setData] = useState<{ content: string; viewBox: string } | null>(null);
+
+  useEffect(() => {
+    fetchColoredHair(spriteId, hairColor, isFacial).then(result => {
+      if (result) setData(result);
+    });
+  }, [spriteId, hairColor, isFacial]);
+
+  if (!data) return null;
+
+  return (
+    <svg
+      className={className}
+      viewBox={data.viewBox}
+      dangerouslySetInnerHTML={{ __html: data.content }}
+    />
+  );
 }
 
 function BodyPreview({ spriteId, bodyColor, className, viewBox }: {
@@ -76,7 +146,6 @@ export function AvatarCustomizer({ onSave: onSaveCallback }: AvatarCustomizerPro
     body: 'body-1',
     bodyColor: '#ffba0a',
     hairColor: '#512e14',
-    expression: 'body-1-h1',
   });
   const [selectedBody, setSelectedBody] = useState('body-1');
   const [showModal, setShowModal] = useState(false);
@@ -409,7 +478,7 @@ export function AvatarCustomizer({ onSave: onSaveCallback }: AvatarCustomizerPro
     }
   };
 
-  const renderOptionPreview = (optionId: string, category?: 'eyewear' | 'facial' | 'headwear' | 'clothing' | 'shoes' | 'accessories') => {
+  const renderOptionPreview = (optionId: string, category?: 'eyewear' | 'facial' | 'headwear' | 'clothing' | 'shoes' | 'accessories' | 'hairColor') => {
     if (optionId === 'none' || optionId.startsWith('none-')) {
       return <span className="avatar-option__label">None</span>;
     }
@@ -421,6 +490,7 @@ export function AvatarCustomizer({ onSave: onSaveCallback }: AvatarCustomizerPro
     let className = "avatar-option__preview";
     let viewBox = "0 0 300 300";
     let bodyColor: string | undefined;
+    let hairColor: string | undefined;
 
     if (activeTab === 'body') {
       if (!optionId.startsWith('#')) {
@@ -433,7 +503,13 @@ export function AvatarCustomizer({ onSave: onSaveCallback }: AvatarCustomizerPro
       viewBox = getBodyViewBox(optionId);
       bodyColor = config.bodyColor || '#ffba0a';
     } else if (activeTab === 'hair') {
-      className = "avatar-option__preview avatar-option__preview--hair";
+      if (category === 'facial') {
+        className = "avatar-option__preview avatar-option__preview--facial";
+        hairColor = config.hairColor || '#512e14';
+      } else {
+        className = "avatar-option__preview avatar-option__preview--hair";
+        hairColor = config.hairColor || '#512e14';
+      }
     } else if (activeTab === 'accessories') {
       if (category === 'eyewear') {
         className = "avatar-option__preview avatar-option__preview--eyewear";
@@ -457,6 +533,17 @@ export function AvatarCustomizer({ onSave: onSaveCallback }: AvatarCustomizerPro
           bodyColor={bodyColor}
           className={className}
           viewBox={viewBox}
+        />
+      );
+    }
+
+    if (hairColor) {
+      return (
+        <HairPreview
+          spriteId={optionId}
+          hairColor={hairColor}
+          className={className}
+          isFacial={category === 'facial'}
         />
       );
     }
@@ -518,7 +605,7 @@ export function AvatarCustomizer({ onSave: onSaveCallback }: AvatarCustomizerPro
             );
           }
 
-          const category = ('category' in option ? option.category : undefined) as 'eyewear' | 'facial' | 'headwear' | 'clothing' | 'shoes' | 'accessories' | undefined;
+          const category = ('category' in option ? option.category : undefined) as 'eyewear' | 'facial' | 'headwear' | 'clothing' | 'shoes' | 'accessories' | 'hairColor' | undefined;
           const selected = isSelected(option.id, category);
           const isColor = option.id.startsWith('#');
 

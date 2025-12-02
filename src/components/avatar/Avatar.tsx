@@ -56,12 +56,13 @@ function InlinedLayer({ spriteId, className, viewBox, dataAttributes }: {
   );
 }
 
-function ColoredHairLayer({ spriteId, className, viewBox, dataAttributes, hairColor }: {
+function ColoredHairLayer({ spriteId, className, viewBox, dataAttributes, hairColor, isFacial = false }: {
   spriteId: string;
   className: string;
   viewBox: string;
   dataAttributes?: Record<string, string>;
   hairColor?: string;
+  isFacial?: boolean;
 }) {
   const [content, setContent] = useState<string>('');
 
@@ -72,7 +73,11 @@ function ColoredHairLayer({ spriteId, className, viewBox, dataAttributes, hairCo
         const palette = getSimpleHairPalette(color);
 
         let coloredContent = result;
-        const colorMappings = {
+        const colorMappings = isFacial ? {
+          '#512e14': palette.base,
+          '#5b3319': palette.highlight,
+          '#602d0b': palette.base
+        } : {
           '#512e14': palette.base,
           '#5b3319': palette.highlight
         };
@@ -85,7 +90,7 @@ function ColoredHairLayer({ spriteId, className, viewBox, dataAttributes, hairCo
         setContent(coloredContent);
       }
     });
-  }, [spriteId, hairColor]);
+  }, [spriteId, hairColor, isFacial]);
 
   if (!content) return null;
 
@@ -171,6 +176,7 @@ export function Avatar({ config, size = 100, className = '', renderMode = 'svg' 
             viewBox={getAccessoryViewBox(config.facial)}
             dataAttributes={{ 'data-facial': toDataAttributeId(config.facial, 'facial') }}
             hairColor={config.hairColor}
+            isFacial={true}
           />
         )}
 
