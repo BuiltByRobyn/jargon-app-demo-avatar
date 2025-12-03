@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState, useRef } from 'react';
 import { AvatarDisplay } from './AvatarDisplay';
 import type { AvatarConfig } from '../../types/avatar';
 
@@ -9,6 +9,10 @@ interface SaveSuccessModalProps {
 }
 
 export function SaveSuccessModal({ isOpen, onClose, config }: SaveSuccessModalProps) {
+  const [avatarStatus, setAvatarStatus] = useState<'loading' | 'success' | 'error'>('loading');
+  const timeoutRef = useRef<NodeJS.Timeout>();
+  const checkIntervalRef = useRef<NodeJS.Timeout>();
+
   useEffect(() => {
     const handleEscape = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
@@ -19,11 +23,44 @@ export function SaveSuccessModal({ isOpen, onClose, config }: SaveSuccessModalPr
     if (isOpen) {
       document.addEventListener('keydown', handleEscape);
       document.body.style.overflow = 'hidden';
+
+      // Reset status when modal opens
+      setAvatarStatus('loading');
+
+      // Check if avatar has rendered (look for avatar-layer elements)
+      let checksPerformed = 0;
+      checkIntervalRef.current = setInterval(() => {
+        const modalPreview = document.querySelector('.save-success-modal__preview');
+        const avatarLayers = modalPreview?.querySelectorAll('.avatar-layer');
+
+        checksPerformed++;
+
+        // If avatar layers exist and have content, mark as success
+        if (avatarLayers && avatarLayers.length > 0) {
+          setAvatarStatus('success');
+          if (checkIntervalRef.current) clearInterval(checkIntervalRef.current);
+          if (timeoutRef.current) clearTimeout(timeoutRef.current);
+        }
+
+        // Stop checking after 10 attempts (2 seconds)
+        if (checksPerformed >= 10) {
+          if (checkIntervalRef.current) clearInterval(checkIntervalRef.current);
+        }
+      }, 200);
+
+      // Timeout fallback: if avatar hasn't loaded after 2 seconds, show fallback
+      timeoutRef.current = setTimeout(() => {
+        if (avatarStatus === 'loading') {
+          setAvatarStatus('error');
+        }
+      }, 2000);
     }
 
     return () => {
       document.removeEventListener('keydown', handleEscape);
       document.body.style.overflow = 'unset';
+      if (timeoutRef.current) clearTimeout(timeoutRef.current);
+      if (checkIntervalRef.current) clearInterval(checkIntervalRef.current);
     };
   }, [isOpen, onClose]);
 
@@ -50,7 +87,20 @@ export function SaveSuccessModal({ isOpen, onClose, config }: SaveSuccessModalPr
         <h2 className="save-success-modal__title">Your Rocky</h2>
 
         <div className="save-success-modal__preview">
-          <AvatarDisplay config={config} size={160} />
+          {avatarStatus === 'error' ? (
+            <img
+              src="/saveScreenRocky.svg"
+              alt="Rocky Avatar"
+              style={{ width: '160px', height: 'auto' }}
+            />
+          ) : (
+            <div style={{
+              opacity: avatarStatus === 'success' ? 1 : 0,
+              transition: 'opacity 0.2s ease-in'
+            }}>
+              <AvatarDisplay config={config} size={160} />
+            </div>
+          )}
         </div>
 
         <div className="save-success-modal__message">
