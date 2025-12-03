@@ -10,8 +10,8 @@ interface SaveSuccessModalProps {
 
 export function SaveSuccessModal({ isOpen, onClose, config }: SaveSuccessModalProps) {
   const [avatarStatus, setAvatarStatus] = useState<'loading' | 'success' | 'error'>('loading');
-  const timeoutRef = useRef<NodeJS.Timeout>();
-  const checkIntervalRef = useRef<NodeJS.Timeout>();
+  const timeoutRef = useRef<number>();
+  const checkIntervalRef = useRef<number>();
 
   useEffect(() => {
     const handleEscape = (e: KeyboardEvent) => {
@@ -24,10 +24,8 @@ export function SaveSuccessModal({ isOpen, onClose, config }: SaveSuccessModalPr
       document.addEventListener('keydown', handleEscape);
       document.body.style.overflow = 'hidden';
 
-      // Reset status when modal opens
       setAvatarStatus('loading');
 
-      // Check if avatar has rendered (look for avatar-layer elements)
       let checksPerformed = 0;
       checkIntervalRef.current = setInterval(() => {
         const modalPreview = document.querySelector('.save-success-modal__preview');
@@ -35,25 +33,22 @@ export function SaveSuccessModal({ isOpen, onClose, config }: SaveSuccessModalPr
 
         checksPerformed++;
 
-        // If avatar layers exist and have content, mark as success
         if (avatarLayers && avatarLayers.length > 0) {
           setAvatarStatus('success');
           if (checkIntervalRef.current) clearInterval(checkIntervalRef.current);
           if (timeoutRef.current) clearTimeout(timeoutRef.current);
         }
 
-        // Stop checking after 10 attempts (2 seconds)
-        if (checksPerformed >= 10) {
+        if (checksPerformed >= 5) {
           if (checkIntervalRef.current) clearInterval(checkIntervalRef.current);
         }
       }, 200);
 
-      // Timeout fallback: if avatar hasn't loaded after 2 seconds, show fallback
       timeoutRef.current = setTimeout(() => {
         if (avatarStatus === 'loading') {
           setAvatarStatus('error');
         }
-      }, 2000);
+      }, 1000);
     }
 
     return () => {
