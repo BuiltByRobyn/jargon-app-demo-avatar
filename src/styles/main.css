@@ -1,6 +1,6 @@
 .app {
   min-height: 100vh;
-  background: linear-gradient(135deg, #FE4D13 0%, #FE8861 100%);
+  background: #FE4D13;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -7769,6 +7769,10 @@
   padding: 2rem 1.5rem;
   position: relative;
   box-shadow: 8px 8px #3d190d;
+  max-height: 98vh;
+  overflow-y: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 .save-success-modal__close {
   position: absolute;
@@ -7865,6 +7869,92 @@
 }
 .save-success-modal__button:active {
   transform: translateY(0);
+}
+
+.splash-screen {
+  font-family: "Poppins", sans-serif;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #FE4D13;
+  color: #4F2110;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 1rem;
+  z-index: 1000;
+  flex-direction: column;
+  overflow-y: auto;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+.splash-screen__card {
+  background-color: #fffdf4;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 400px;
+  padding: 2rem 1.5rem;
+  margin-bottom: 2rem;
+  position: relative;
+  box-shadow: 8px 8px #3d190d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+.splash-screen__logo {
+  width: 120px;
+  height: auto;
+}
+.splash-screen__title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #4F2110;
+  text-align: center;
+  margin: 0;
+}
+.splash-screen p {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+.splash-screen__preview {
+  width: 240px;
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.splash-screen__preview img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.splash-screen__button {
+  width: 80%;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #FFDF8E;
+  color: #3D190D;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+.splash-screen__button:hover {
+  background-color: #FFBA0A;
+  transform: translateY(-1px);
+}
+.splash-screen__button:active {
+  transform: translateY(0);
+}
+.splash-screen__footer img {
+  width: 100%;
+  align-self: center;
 }
 
 * {
