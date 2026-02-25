@@ -100,7 +100,7 @@ export function SaveSuccessModal({ isOpen, onClose, config }: SaveSuccessModalPr
 
         <div className="save-success-modal__message">
           <p>
-            Remember to tag{' '}
+            Remember to follow{' '}
             <a
               href="https://www.instagram.com/jargon.app/"
               target="_blank"
@@ -109,12 +109,8 @@ export function SaveSuccessModal({ isOpen, onClose, config }: SaveSuccessModalPr
             >
               @jargon.app
             </a>
-            {' '}on your Instagram story to be featured!
+            {' '}via Instagram!
           </p>
-          <p className="save-success-modal__message--emphasis">
-            And especially don't forget...
-          </p>
-          <p className="save-success-modal__message--bold">VOTE TEAM JARGON</p>
         </div>
 
         {/* <button
